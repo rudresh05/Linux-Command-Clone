@@ -5,3 +5,7 @@ class Shell :
         while True:
             command = input("$ ")
             print(command)
+
+            if command == "exit":
+                print("good bye!")
+                break
