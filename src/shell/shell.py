@@ -1,11 +1,17 @@
-class Shell :
+from src.parser.parser import Parser
+
+class Shell:
     def run(self):
-        print("Linux Clone Started")
+        parser = Parser()
 
         while True:
-            command = input("$ ")
+            line = input("$ ")
+
+            command, args = parser.parse(line)
+
             print(command)
+            print(args)
 
             if command == "exit":
-                print("good bye!")
+                print("goodbye!")
                 break
